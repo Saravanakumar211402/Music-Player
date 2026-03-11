@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♪Playtunes♪</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="shortcut icon" href="images/music-player.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="content">
+        <h1 id="title">PLAY♪UNES</h1>
+        <div class="top-bar">
+            <div class="now-playing">Playing x of y</div>
+        </div>
+        <div class="image-wrapper">
+            <div class="music-image">
+                <img src="images/img1.jpg" alt="error">
+            </div>
+        </div>
+        <div class="music-titles">
+            <p class="name">6 Shots - NEFFEX</p>
+            <p class="artist">NEFFEX</p>
+        </div>
+        <div class="progress-details">
+            <div class="progress-bar">
+                <span></span>
+            </div>
+            <div class="time">
+                <span class="current">0:00</span>
+                <span class="final">5:30</span>
+            </div>
+        </div>
+        <div class="control-btn">
+            <span class="material-symbols-rounded" id="repeat">repeat</span>
+            <span class="material-symbols-rounded" id="prev">skip_previous</span>
+            <div class="play">
+                <span class="material-symbols-rounded">play_arrow</span>
+            </div>
+            <span class="material-symbols-rounded" id="next">skip_next</span>
+            <span class="material-symbols-rounded" id="shuffle">shuffle</span>
+        </div>
+        <div id="wave">
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+        </div>
+    </div>
+    <audio src="music/music1.mp3" class="main-song"></audio>
+    <script src="js/playlist.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
